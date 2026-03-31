@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Bhairava Academy</title>
+    <!-- favicon placeholder -->
+    <link rel="icon" href="assets/images/logo.jpg" type="image/jpeg">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link href="assets/css/styles.css" rel="stylesheet">
+    <style>
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            aspect-ratio: 4/3;
+            background: var(--bg-card);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+        .gallery-item i {
+            font-size: 3rem;
+            color: rgba(255,255,255,0.1);
+        }
+        .gallery-item .overlay {
+            position: absolute;
+            bottom: -100%;
+            left: 0;
+            width: 100%;
+            background: rgba(2, 6, 19, 0.9);
+            padding: 20px;
+            text-align: center;
+            transition: var(--transition);
+        }
+        .gallery-item:hover .overlay {
+            bottom: 0;
+        }
+        .filter-btn {
+            background: rgba(255,255,255,0.05);
+            border: none;
+            color: var(--text-muted);
+            padding: 8px 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: var(--transition);
+            margin: 0 5px 10px;
+        }
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--accent-color);
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Navigation (Reused) -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="./index.html" class="logo">
+                <img src="assets/images/logo.jpg" alt="" onerror="this.style.display='none'">
+                BHAIRAVA ACADEMY
+            </a>
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav class="nav-links">
+                <a href="./index.html">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./courses.html">Courses</a>
+                <a href="./results.html">Results</a>
+                <a href="./gallery.html">Gallery</a>
+                <a href="./faculty.html">Faculty</a>
+                <a href="./testimonials.html">Testimonials</a>
+                <a href="./resources.html">Resources</a>
+                <a href="./contact.html">Contact</a>
+                <a href="./admissions.html" class="btn btn-primary" style="color: #000; padding: 10px 20px;">Enroll Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero" style="min-height: 40vh; padding: 60px 0;">
+        <div class="container text-center fade-in">
+            <h1 class="heading-jumbo">Life at <span class="text-accent">Bhairava</span></h1>
+            <p>A glimpse into our classrooms, success celebrations, and disciplined academic environment.</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section">
+        <div class="container fade-in">
+            <!-- Filter Bar -->
+            <div class="text-center mb-4">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Classroom Focus</button>
+                <button class="filter-btn">Success Celebrations</button>
+                <button class="filter-btn">Mock Tests</button>
+                <button class="filter-btn">Campus</button>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item">
+                    <i class="fas fa-images"></i>
+                    <div class="overlay">
+                        <h4 class="text-accent">Success Ceremony</h4>
+                        <p class="text-muted" style="font-size:0.8rem;">Honoring our Navodaya Selection 2026 Batch</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item">
+                    <i class="fas fa-book-reader"></i>
+                    <div class="overlay">
+                        <h4 class="text-accent">Classroom Focus</h4>
+                        <p class="text-muted" style="font-size:0.8rem;">Interactive Mathematics Lesson</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item">
+                    <i class="fas fa-edit"></i>
+                    <div class="overlay">
+                        <h4 class="text-accent">Weekly Mock Tests</h4>
+                        <p class="text-muted" style="font-size:0.8rem;">Simulating real exam environments via OMR</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item">
+                    <i class="fas fa-users"></i>
+                    <div class="overlay">
+                        <h4 class="text-accent">Doubt Clearance Session</h4>
+                        <p class="text-muted" style="font-size:0.8rem;">One-on-one interaction with faculty</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 5 -->
+                <div class="gallery-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div class="overlay">
+                        <h4 class="text-accent">Alumni Meet</h4>
+                        <p class="text-muted" style="font-size:0.8rem;">Seniors encouraging the 2026 Batch</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6 -->
+                <div class="gallery-item">
+                    <i class="fas fa-building"></i>
+                    <div class="overlay">
+                        <h4 class="text-accent">Library / Study Hall</h4>
+                        <p class="text-muted" style="font-size:0.8rem;">Silent disciplined study zone</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <a href="./admissions.html" class="btn btn-primary" style="margin-top: 20px;">Join Our Academy</a>
+            </div>
+        </div>
+    </section>
+
+        <!-- Footer Main -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column 1 -->
+                <div class="footer-col" style="padding-right: 20px;">
+                    <a href="./index.html" class="logo mb-2" style="font-size: 1.3rem; flex-direction: column; align-items: flex-start; gap: 8px;">
+                        <span style="color: var(--accent-light); display: flex; align-items: center; gap: 12px; font-size: 1.1rem; text-align: left; line-height: 1.2;"><img src="assets/images/logo.jpg" alt="" onerror="this.style.display='none'" style="height: 65px; vertical-align: middle;"> <span>BHAIRAVA<br>ACADEMY</span></span>
+                        <span style="font-size: 0.7rem; letter-spacing: 2px; color: var(--text-muted); text-transform: uppercase; font-family: var(--font-body); font-weight: 500;">Brains over books!</span>
+                    </a>
+                    <p class="text-muted mb-4 pt-2">Empowering rural children with expert coaching for government residential school entrance exams. Disciplined. Affordable. Result-oriented.</p>
+                    <div class="social-links" style="display: flex; gap: 10px;">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a target="_blank" href="https://www.instagram.com/bhairava.academy?igsh=MXE3MjVoNm1wZzlocA%3D%3D&amp;utm_source=qr" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/917899198683" class="social-icon" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="mailto:bairavaacademy18@gmail.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Column 2 -->
+                <div class="footer-col">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="./index.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Home</a></li>
+                        <li><a href="./about.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>About Us</a></li>
+                        <li><a href="./results.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Our Results</a></li>
+                        <li><a href="./courses.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Courses</a></li>
+                        <li><a href="./admissions.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Admissions</a></li>
+                        <li><a href="./contact.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="footer-col">
+                    <h3 class="footer-heading">Courses</h3>
+                    <ul class="footer-links">
+                        <li><a href="./courses.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>JNVST / Navodaya</a></li>
+                        <li><a href="./courses.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Sainik School</a></li>
+                        <li><a href="./courses.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Adarsha Vidyalaya</a></li>
+                        <li><a href="./courses.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Morarji Desai</a></li>
+                        <li><a href="./courses.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Mock Test Series</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="footer-col">
+                    <h3 class="footer-heading">Contact</h3>
+                    <ul class="footer-links">
+                        <li><a href="tel:+917899198683"><i class="fas fa-phone-alt text-accent" style="width:20px; text-align:center; margin-right:5px;"></i>7899198683 / 7019457255</a></li>
+                        <li><a href="https://whatsapp.com/channel/0029VbD39Xx0rGiJ7jpYld1O" target="_blank"><i class="fab fa-whatsapp text-accent" style="width:20px; text-align:center; margin-right:5px;"></i>WhatsApp Channel</a></li>
+                        <li><a target="_blank" href="https://www.instagram.com/bhairava.academy?igsh=MXE3MjVoNm1wZzlocA%3D%3D&amp;utm_source=qr"><i class="fab fa-instagram text-accent" style="width:20px; text-align:center; margin-right:5px;"></i>Instagram</a></li>
+                        <li><a href="mailto:bairavaacademy18@gmail.com"><i class="fas fa-envelope text-accent" style="width:20px; text-align:center; margin-right:5px;"></i>Email</a></li>
+                        <li><a href="./contact.html"><i class="fas fa-map-marker-alt text-accent" style="width:20px; text-align:center; margin-right:5px;"></i>Location</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom mt-4">
+                <p>&copy; 2026 Bhairava Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/scripts.js"></script>
+</body>
+</html>

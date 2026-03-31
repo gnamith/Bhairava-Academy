@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials | Bhairava Academy</title>
+    <!-- favicon placeholder -->
+    <link rel="icon" href="assets/images/logo.jpg" type="image/jpeg">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link href="assets/css/styles.css" rel="stylesheet">
+    <style>
+        .testimonial-card {
+            background: var(--bg-card);
+            border-left: 5px solid var(--accent-light);
+            padding: 40px;
+            border-radius: 0 15px 15px 0;
+            position: relative;
+            margin-bottom: 30px;
+        }
+        .quote-icon {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 3rem;
+            color: rgba(255, 255, 255, 0.05);
+        }
+        .testimonial-content {
+            font-size: 1.1rem;
+            font-style: italic;
+            color: var(--text-light);
+            margin-bottom: 25px;
+            line-height: 1.8;
+            position: relative;
+            z-index: 1;
+        }
+        .author-box {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: rgba(252, 163, 17, 0.2);
+            color: var(--accent-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+        .author-info h4 { margin: 0; font-size: 1.1rem; }
+        .author-info p { margin: 0; font-size: 0.85rem; color: var(--text-muted); }
+    </style>
+</head>
+<body>
+
+    <!-- Main Navigation (Reused) -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="./index.html" class="logo">
+                <img src="assets/images/logo.jpg" alt="" onerror="this.style.display='none'">
+                BHAIRAVA ACADEMY
+            </a>
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav class="nav-links">
+                <a href="./index.html">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./courses.html">Courses</a>
+                <a href="./results.html">Results</a>
+                <a href="./gallery.html">Gallery</a>
+                <a href="./faculty.html">Faculty</a>
+                <a href="./testimonials.html">Testimonials</a>
+                <a href="./resources.html">Resources</a>
+                <a href="./contact.html">Contact</a>
+                <a href="./admissions.html" class="btn btn-primary" style="color: #000; padding: 10px 20px;">Enroll Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero" style="min-height: 40vh; padding: 60px 0;">
+        <div class="container text-center fade-in">
+            <h1 class="heading-jumbo">Stories of <span class="text-accent">Trust</span></h1>
+            <p>Hear from the parents and students whose lives transformed with our coaching.</p>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section">
+        <div class="container fade-in">
+            
+            <div class="text-center mb-4">
+                <div class="badge text-white" style="background:var(--secondary-color);">Real Voices From Rural India</div>
+                <h2 class="heading-sec mt-2">Parent & Student Reviews</h2>
+            </div>
+
+            <!-- Review 1 (Parent) -->
+            <div class="testimonial-card">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="testimonial-content">
+                    "We belong to a middle-class agricultural family with big dreams for our child. Navodaya was a dream, but we lacked guidance. Bhairava Academy took my son, Naveen, under their wing. The discipline, the rigorous mock tests, and the personal motivation they gave him were phenomenal. Today, he is a selected Navodyan. I owe my child's future to their dedication."
+                </div>
+                <div class="author-box">
+                    <div class="author-avatar">M</div>
+                    <div class="author-info">
+                        <h4>Father of Naveen Nayaka M</h4>
+                        <p>Parent - 2025/26 Batch</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 2 (Student) -->
+            <div class="testimonial-card">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="testimonial-content">
+                    "Before joining Bhairava Academy, I was terrified of the Mental Ability and Arithmetic sections. My teachers here sat with me during doubt sessions entirely after class until I was confident. The weekly OMR tests removed my exam fear completely. I cracked JNVST with pride only because of the strict and lovable faculty."
+                </div>
+                <div class="author-box">
+                    <div class="author-avatar">H</div>
+                    <div class="author-info">
+                        <h4>Harshitha S</h4>
+                        <p>Selected Student - Navodaya 2026 Batch</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 3 (Parent) -->
+            <div class="testimonial-card">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="testimonial-content">
+                    "When I heard their first batch only had 10 kids, I was skeptical. But then I saw their approach—intensely personalized and no marketing noise. They are incredibly honest folks. Sinchana clearing the JNVST entrance proved to the whole village that real education doesn't need huge corporate setups, it just needs the heart of Bhairava Academy."
+                </div>
+                <div class="author-box">
+                    <div class="author-avatar">S</div>
+                    <div class="author-info">
+                        <h4>Parent of Sinchana M</h4>
+                        <p>Parent - 2025/26 Batch</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Action Area -->
+            <div class="card text-center mt-4" style="background: linear-gradient(to right, var(--bg-dark), var(--primary-color)); box-shadow: 0 0 20px rgba(0,0,0,0.5);">
+                <h3 class="mb-2 text-accent">Ready to Start Your Child’s Journey?</h3>
+                <p class="mb-4 text-muted">A 30% success rate is waiting for its next champion.</p>
+                <a href="./admissions.html" class="btn btn-primary" style="padding: 15px 30px; font-size:1.1rem;">Enroll in Our 2026 Batch</a>
+            </div>
+
+        </div>
+    </section>
+
+        <!-- Footer Main -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column 1 -->
+                <div class="footer-col" style="padding-right: 20px;">
+                    <a href="./index.html" class="logo mb-2" style="font-size: 1.3rem; flex-direction: column; align-items: flex-start; gap: 8px;">
+                        <span style="color: var(--accent-light); display: flex; align-items: center; gap: 12px; font-size: 1.1rem; text-align: left; line-height: 1.2;"><img src="assets/images/logo.jpg" alt="" onerror="this.style.display='none'" style="height: 65px; vertical-align: middle;"> <span>BHAIRAVA<br>ACADEMY</span></span>
+                        <span style="font-size: 0.7rem; letter-spacing: 2px; color: var(--text-muted); text-transform: uppercase; font-family: var(--font-body); font-weight: 500;">Brains over books!</span>
+                    </a>
+                    <p class="text-muted mb-4 pt-2">Empowering rural children with expert coaching for government residential school entrance exams. Disciplined. Affordable. Result-oriented.</p>
+                    <div class="social-links" style="display: flex; gap: 10px;">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a target="_blank" href="https://www.instagram.com/bhairava.academy?igsh=MXE3MjVoNm1wZzlocA%3D%3D&amp;utm_source=qr" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/917899198683" class="social-icon" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="mailto:bairavaacademy18@gmail.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Column 2 -->
+                <div class="footer-col">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="./index.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Home</a></li>
+                        <li><a href="./about.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>About Us</a></li>
+                        <li><a href="./results.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Our Results</a></li>
+                        <li><a href="./courses.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Courses</a></li>
+                        <li><a href="./admissions.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Admissions</a></li>
+                        <li><a href="./contact.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="footer-col">
+                    <h3 class="footer-heading">Courses</h3>
+                    <ul class="footer-links">
+                        <li><a href="./courses.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>JNVST / Navodaya</a></li>
+                        <li><a href="./courses.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Sainik School</a></li>
+                        <li><a href="./courses.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Adarsha Vidyalaya</a></li>
+                        <li><a href="./courses.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Morarji Desai</a></li>
+                        <li><a href="./courses.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Mock Test Series</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="footer-col">
+                    <h3 class="footer-heading">Contact</h3>
+                    <ul class="footer-links">
+                        <li><a href="tel:+917899198683"><i class="fas fa-phone-alt text-accent" style="width:20px; text-align:center; margin-right:5px;"></i>7899198683 / 7019457255</a></li>
+                        <li><a href="https://whatsapp.com/channel/0029VbD39Xx0rGiJ7jpYld1O" target="_blank"><i class="fab fa-whatsapp text-accent" style="width:20px; text-align:center; margin-right:5px;"></i>WhatsApp Channel</a></li>
+                        <li><a target="_blank" href="https://www.instagram.com/bhairava.academy?igsh=MXE3MjVoNm1wZzlocA%3D%3D&amp;utm_source=qr"><i class="fab fa-instagram text-accent" style="width:20px; text-align:center; margin-right:5px;"></i>Instagram</a></li>
+                        <li><a href="mailto:bairavaacademy18@gmail.com"><i class="fas fa-envelope text-accent" style="width:20px; text-align:center; margin-right:5px;"></i>Email</a></li>
+                        <li><a href="./contact.html"><i class="fas fa-map-marker-alt text-accent" style="width:20px; text-align:center; margin-right:5px;"></i>Location</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom mt-4">
+                <p>&copy; 2026 Bhairava Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/scripts.js"></script>
+</body>
+</html>

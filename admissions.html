@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions | Bhairava Academy</title>
+    <!-- favicon placeholder -->
+    <link rel="icon" href="assets/images/logo.jpg" type="image/jpeg">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link href="assets/css/styles.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Main Navigation (Reused) -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="./index.html" class="logo">
+                <img src="assets/images/logo.jpg" alt="" onerror="this.style.display='none'">
+                BHAIRAVA ACADEMY
+            </a>
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav class="nav-links">
+                <a href="./index.html">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./courses.html">Courses</a>
+                <a href="./results.html">Results</a>
+                <a href="./gallery.html">Gallery</a>
+                <a href="./faculty.html">Faculty</a>
+                <a href="./testimonials.html">Testimonials</a>
+                <a href="./resources.html">Resources</a>
+                <a href="./contact.html">Contact</a>
+                <a href="./admissions.html" class="btn btn-primary" style="color: #000; padding: 10px 20px;">Enroll Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero" style="min-height: 40vh; padding: 60px 0;">
+        <div class="container text-center fade-in">
+            <div class="badge" style="background:#ff3333; color:white; border:none; animation: pulse 2s infinite;">🔥 Limited Seats Available for 2026 Batch</div>
+            <h1 class="heading-jumbo">Secure Your Child’s <span class="text-accent">Future</span></h1>
+            <p>Join the academy with the proven 30% selection record. Begin the admission process below.</p>
+        </div>
+    </section>
+
+    <!-- Admission Area -->
+    <section class="section pt-0">
+        <div class="container fade-in">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 50px;">
+                
+                <!-- Admission Steps -->
+                <div>
+                    <h2 class="heading-sec">Step-by-Step Admission Process</h2>
+                    
+                    <div style="display:flex; margin-bottom: 25px;">
+                        <div style="width: 50px; height: 50px; background: var(--accent-color); color: #000; border-radius: 50%; display:flex; align-items:center; justify-content:center; font-weight:bold; font-size: 1.2rem; flex-shrink: 0;">1</div>
+                        <div style="margin-left: 20px;">
+                            <h3 class="text-white mb-1">Fill the Enquiry Form</h3>
+                            <p class="text-muted">Enter your child's basic details in the contact form or message us directly on WhatsApp.</p>
+                        </div>
+                    </div>
+                    
+                    <div style="display:flex; margin-bottom: 25px;">
+                        <div style="width: 50px; height: 50px; background: var(--secondary-color); color: var(--white); border: 2px solid var(--accent-color); border-radius: 50%; display:flex; align-items:center; justify-content:center; font-weight:bold; font-size: 1.2rem; flex-shrink: 0;">2</div>
+                        <div style="margin-left: 20px;">
+                            <h3 class="text-white mb-1">Counselling Session</h3>
+                            <p class="text-muted">We will schedule a brief phone call or an in-person campus visit to assess eligibility and align goals.</p>
+                        </div>
+                    </div>
+                    
+                    <div style="display:flex; margin-bottom: 25px;">
+                        <div style="width: 50px; height: 50px; background: var(--secondary-color); color: var(--white); border: 2px solid var(--accent-color); border-radius: 50%; display:flex; align-items:center; justify-content:center; font-weight:bold; font-size: 1.2rem; flex-shrink: 0;">3</div>
+                        <div style="margin-left: 20px;">
+                            <h3 class="text-white mb-1">Registration & Enrollment</h3>
+                            <p class="text-muted">Complete the admission documentations and fee prerequisites to lock your seat in the limited 2026 Batch.</p>
+                        </div>
+                    </div>
+
+                    <div style="padding: 20px; border-left: 4px solid var(--success); background: rgba(46, 196, 182, 0.05); margin-top: 40px;">
+                        <p style="font-weight: 600; color: var(--white);"><i class="fas fa-info-circle text-accent"></i> Why act fast?</p>
+                        <p class="text-muted" style="font-size:0.9rem;">To maintain our remarkable 30% success rate, we are only onboarding a limited number of students per batch to ensure deep, customized focus for each student.</p>
+                    </div>
+                </div>
+
+                <!-- Admission Form -->
+                <div class="card" style="box-shadow: 0 10px 40px rgba(0,0,0,0.8);">
+                    <h2 class="mb-3 text-accent">Apply Request Form</h2>
+                    <p class="text-muted mb-4">Leave your details and our admission counselor will call you back immediately.</p>
+                    
+                    <form id="admissionsForm" onsubmit="submitAdmissionsToWhatsApp(event)">
+                        <div class="form-group">
+                            <label>Student's Full Name *</label>
+                            <input type="text" id="admName" class="form-control" placeholder="E.g., Manoj Kumar" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Parent's Contact Number *</label>
+                            <input type="tel" id="admPhone" class="form-control" placeholder="+91 90000 00000" pattern="[0-9]{10}" title="Ten digit mobile number" required>
+                        </div>
+                        
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                            <div class="form-group">
+                                <label>Current Class *</label>
+                                <select id="admClass" class="form-control" required style="appearance: none;">
+                                    <option value="">Select Class</option>
+                                    <option value="Class 3">Class 3</option>
+                                    <option value="Class 4">Class 4</option>
+                                    <option value="Class 5">Class 5</option>
+                                    <option value="Class 6">Class 6</option>
+                                    <option value="Class 7">Class 7</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Target Exam *</label>
+                                <select id="admExam" class="form-control" required style="appearance: none;">
+                                    <option value="">Select Target</option>
+                                    <option value="JNVST">JNVST (Navodaya)</option>
+                                    <option value="Sainik">Sainik School</option>
+                                    <option value="State">Adarsha / Morarji</option>
+                                    <option value="Mock">Test Series</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Any Message (Optional)</label>
+                            <textarea id="admMessage" class="form-control" rows="3" placeholder="Tell us about the student's current prep level..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 15px;">Submit Application</button>
+                    </form>
+                    
+                    <hr style="border-color: rgba(255,255,255,0.05); margin: 25px 0;">
+                    
+                    <div class="text-center">
+                        <p class="text-muted mb-2">Or talk to us directly right now</p>
+                        <a href="tel:+917899198683" class="btn btn-outline mb-2" style="width: 100%;"><i class="fas fa-phone-alt"></i> Call 78991 98683 / 70194 57255</a>
+                        <a target="_blank" href="https://wa.me/917899198683" class="btn btn-whatsapp" style="width: 100%;"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+        <!-- Footer Main -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column 1 -->
+                <div class="footer-col" style="padding-right: 20px;">
+                    <a href="./index.html" class="logo mb-2" style="font-size: 1.3rem; flex-direction: column; align-items: flex-start; gap: 8px;">
+                        <span style="color: var(--accent-light); display: flex; align-items: center; gap: 12px; font-size: 1.1rem; text-align: left; line-height: 1.2;"><img src="assets/images/logo.jpg" alt="" onerror="this.style.display='none'" style="height: 65px; vertical-align: middle;"> <span>BHAIRAVA<br>ACADEMY</span></span>
+                        <span style="font-size: 0.7rem; letter-spacing: 2px; color: var(--text-muted); text-transform: uppercase; font-family: var(--font-body); font-weight: 500;">Brains over books!</span>
+                    </a>
+                    <p class="text-muted mb-4 pt-2">Empowering rural children with expert coaching for government residential school entrance exams. Disciplined. Affordable. Result-oriented.</p>
+                    <div class="social-links" style="display: flex; gap: 10px;">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a target="_blank" href="https://www.instagram.com/bhairava.academy?igsh=MXE3MjVoNm1wZzlocA%3D%3D&amp;utm_source=qr" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/917899198683" class="social-icon" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="mailto:bairavaacademy18@gmail.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Column 2 -->
+                <div class="footer-col">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="./index.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Home</a></li>
+                        <li><a href="./about.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>About Us</a></li>
+                        <li><a href="./results.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Our Results</a></li>
+                        <li><a href="./courses.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Courses</a></li>
+                        <li><a href="./admissions.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Admissions</a></li>
+                        <li><a href="./contact.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="footer-col">
+                    <h3 class="footer-heading">Courses</h3>
+                    <ul class="footer-links">
+                        <li><a href="./courses.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>JNVST / Navodaya</a></li>
+                        <li><a href="./courses.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Sainik School</a></li>
+                        <li><a href="./courses.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Adarsha Vidyalaya</a></li>
+                        <li><a href="./courses.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Morarji Desai</a></li>
+                        <li><a href="./courses.html"><i class="fas fa-chevron-right text-accent" style="font-size:0.7em; margin-right:8px;"></i>Mock Test Series</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="footer-col">
+                    <h3 class="footer-heading">Contact</h3>
+                    <ul class="footer-links">
+                        <li><a href="tel:+917899198683"><i class="fas fa-phone-alt text-accent" style="width:20px; text-align:center; margin-right:5px;"></i>7899198683 / 7019457255</a></li>
+                        <li><a href="https://whatsapp.com/channel/0029VbD39Xx0rGiJ7jpYld1O" target="_blank"><i class="fab fa-whatsapp text-accent" style="width:20px; text-align:center; margin-right:5px;"></i>WhatsApp Channel</a></li>
+                        <li><a target="_blank" href="https://www.instagram.com/bhairava.academy?igsh=MXE3MjVoNm1wZzlocA%3D%3D&amp;utm_source=qr"><i class="fab fa-instagram text-accent" style="width:20px; text-align:center; margin-right:5px;"></i>Instagram</a></li>
+                        <li><a href="mailto:bairavaacademy18@gmail.com"><i class="fas fa-envelope text-accent" style="width:20px; text-align:center; margin-right:5px;"></i>Email</a></li>
+                        <li><a href="./contact.html"><i class="fas fa-map-marker-alt text-accent" style="width:20px; text-align:center; margin-right:5px;"></i>Location</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom mt-4">
+                <p>&copy; 2026 Bhairava Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/scripts.js"></script>
+    <style>
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 51, 51, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(255, 51, 51, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 51, 51, 0); }
+        }
+    </style>
+</body>
+</html>
